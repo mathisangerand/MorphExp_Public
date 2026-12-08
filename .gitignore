@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Editors / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data and analysis outputs (never commit data)
+*.csv
+*.npy
+*.npz
+*.h5
+*.mat
+*.xlsx
+*.joblib
+*.pkl
+*.zip
+*.tar
+*.gz
+Real_centered_locs/
+Opexebo_cell_analysis*/
+shuffle_data*/
+figures/

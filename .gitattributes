@@ -1,0 +1,6 @@
+# Normalise line endings
+* text=auto eol=lf
+
+# Strip notebook outputs on commit (run once: pip install nbstripout && nbstripout --install)
+*.ipynb filter=nbstripout
+*.ipynb diff=ipynb

@@ -1,0 +1,22 @@
+# Python >= 3.10 (tested with Python 3.13)
+numpy
+scipy
+pandas<3         # the analysis was run with pandas 2.x (pandas 3 changes copy semantics)
+matplotlib
+seaborn
+plotly
+kaleido          # static export of plotly figures (pdf/png/svg)
+scikit-image
+opencv-python    # required by the bundled opexebo
+astropy
+sep              # peak search used for place-field detection
+shapely
+parmap
+tqdm
+joblib
+openpyxl         # Excel outputs written in notebook 02
+jupyter
+nest_asyncio
+
+# Optional: estimation plots in notebook 03
+# dabest
