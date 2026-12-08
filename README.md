@@ -1,6 +1,6 @@
 # MorphExp: CA3 spatial coding along a square-to-circle morph continuum
 
-Analysis code from my ESPCI Paris–PSL third-year research project (P3A, 2025), carried out in the Donato lab (Biozentrum, University of Basel).
+Analysis code from my ESPCI Paris–PSL third-year research project (P3A, 2025), carried out in the Donato lab (Biozentrum, University of Basel). Report available on request.
 
 Mice explore a box whose shape changes in steps between a familiar square and a familiar circle, while CA3 activity is recorded with one-photon calcium imaging (miniscope, 20 Hz). The code compares the spatial code between environments at three levels:
 
